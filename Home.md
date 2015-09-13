@@ -2,7 +2,9 @@
 
 As developers sometimes we have a pattern of developing software, we might like to have a standard structure of our code or simple write some code based on existing projects we have. I decided to create this project first to fully understand the scala language and also for speed up my development process in my personal projects. 
 
-With this tool you can generate code from Database,Xml Files and Json Files. The Xml option generation is still limited compared to Database and we are still working with the Json option. For the moment you can start working with database approach. Let's say you want to create a simple c# class based on a table you have in your database.  First we need to create the json configuration here is an example of it:
+With this tool you can generate code from Database,Xml Files and Json Files. The Xml option generation is still limited compared to Database and we are still working with the Json option. For the moment you can start working with database approach. Let's say you want to create a simple c# class based on a table you have in your database.  First we need to create the json configuration.
+
+## Configuration File
 
 ```json
 {  
